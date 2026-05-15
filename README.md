@@ -235,4 +235,4 @@ MIT License - feel free to use for your project submission!
 
 ---
 
-Built with ❤️ for your e-commerce MVP needs. Good luck with your project submission! 🎉
+
